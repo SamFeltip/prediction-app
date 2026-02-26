@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: "Predict - Prediction Markets",
   description: "Create and bet on wagers",
   icons: {
-    icon: "/favicon.ico",
+    icon: "/logo.svg",
     apple: "/apple-icon.png",
   },
   manifest: "/manifest.json",
